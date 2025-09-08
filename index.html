@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estimador de Costos para Proyectos Hoteleros</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Estimador de Costos para Proyectos de Telecomunicaciones en Hoteles</h1>
+        <form id="estimator-form">
+            <!-- Sección de Hardware -->
+            <div class="category">
+                <h2>1. Hardware y Despliegue de Infraestructura</h2>
+                <div class="item">
+                    <label for="puntos-red">Puntos de Red (Fibra Óptica GPON)</label>
+                    <input type="number" id="puntos-red" min="0" value="0">
+                </div>
+                <div class="item">
+                    <label for="olt">Equipos OLT (Terminal de Línea Óptica)</label>
+                    <input type="number" id="olt" min="0" value="0">
+                </div>
+                <div class="item">
+                    <label for="internet-dedicado">Internet Dedicado (Ancho de Banda en Mbps)</label>
+                    <input type="number" id="internet-dedicado" min="0" value="0">
+                </div>
+                <div class="item">
+                    <label for="vpn-eventos">VPN para Eventos (Días)</label>
+                    <input type="number" id="vpn-eventos" min="0" value="0">
+                </div>
+                <div class="item">
+                    <label for="bloqueo-contenidos">Usuarios para Bloqueo de Contenidos</label>
+                    <input type="number" id="bloqueo-contenidos" min="0" value="0">
+                </div>
+                <div class="item">
+                    <label for="tv-habitaciones">Habitaciones con Televisión Interactiva</label>
+                    <input type="number" id="tv-habitaciones" min="0" value="0">
+                </div>
+                <div class="item">
+                    <label for="telefonos-ip">Teléfonos IP (Unidades)</label>
+                    <input type="number" id="telefonos-ip" min="0" value="0">
+                </div>
+                <div class="item">
+                    <label for="central-telefonica">¿Central Telefónica IP Física (PBX)?</label>
+                    <input type="checkbox" id="central-telefonica">
+                </div>
+                <div class="item">
+                    <label for="cctv-camaras">Cámaras IP con IA (Unidades)</label>
+                    <input type="number" id="cctv-camaras" min="0" value="0">
+                </div>
+                <div class="item">
+                    <label for="iot-habitaciones">Habitaciones con IoT (Cortinas, Aires, etc.)</label>
+                    <input type="number" id="iot-habitaciones" min="0" value="0">
+                </div>
+            </div>
+
+            <!-- Sección de Software -->
+            <div class="category">
+                <h2>2. Software</h2>
+                <div class="item">
+                    <label for="pms-habitaciones">Habitaciones con Software de Administración (PMS)</label>
+                    <input type="number" id="pms-habitaciones" min="0" value="0">
+                </div>
+                <div class="item">
+                    <label for="software-contabilidad">¿Software de Contabilidad?</label>
+                    <input type="checkbox" id="software-contabilidad">
+                </div>
+                <div class="item">
+                    <label for="software-reservas">¿Software de Reservas?</label>
+                    <input type="checkbox" id="software-reservas">
+                </div>
+                <div class="item">
+                    <label for="software-pos">Terminales para Restaurante (POS)</label>
+                    <input type="number" id="software-pos" min="0" value="0">
+                </div>
+                <div class="item">
+                    <label for="agentes-ia">¿Agentes de IA (Chatbots)?</label>
+                    <input type="checkbox" id="agentes-ia">
+                </div>
+            </div>
+        </form>
+
+        <!-- Sección de Resultados -->
+        <div class="results">
+            <h2>Estimación de Costos</h2>
+            <div class="result-item">
+                <span>Costo Inicial (CAPEX):</span>
+                <span id="capex-total">$0 COP</span>
+            </div>
+            <div class="result-item">
+                <span>Costo Mensual Recurrente (OPEX):</span>
+                <span id="opex-total">$0 COP</span>
+            </div>
+            <hr>
+            <div class="result-item total">
+                <span>Costo Total Estimado (Primer Año):</span>
+                <span id="total-anual">$0 COP</span>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
